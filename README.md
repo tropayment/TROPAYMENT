@@ -1,16 +1,14 @@
-## Hi there 👋
+ TroPayment
 
-<!--
-**tropayment/TROPAYMENT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+TroPayment is an online payment platform.
 
-Here are some ideas to get you started:
+Website:
+https://tropayment.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+- Online Payments
+- Payment Processing
+- Digital Transactions
+
+More information:
+https://tropayment.com
